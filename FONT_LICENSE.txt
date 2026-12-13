@@ -1,0 +1,2 @@
+The bundled sport_sans.ttf is DejaVu Sans, distributed under the Bitstream Vera / DejaVu font license.
+See https://dejavu-fonts.github.io/License.html for the license text.
